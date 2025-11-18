@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jardinería Pro — Servicios Profesionales</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Pequeños estilos personalizados */
+    .hero {
+      background: linear-gradient(180deg, rgba(34,197,94,0.06), rgba(34,197,94,0.02));
+      padding: 5rem 0;
+    }
+    .hero .card-mock {
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+    .service-icon {
+      font-size: 2rem;
+    }
+    .price-badge {
+      font-weight:700;
+      background: rgba(34,197,94,0.08);
+      color: #166534;
+      padding: 0.35rem 0.6rem;
+      border-radius: 8px;
+    }
+    footer { background:#0f172a; color:#cbd5e1 }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Jardinería Pro</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#precios">Precios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h1 class="display-5 fw-bold">Cuidamos tu jardín como si fuera nuestro</h1>
+        <p class="lead">Servicios profesionales de jardinería, mantenimiento y diseño para hogares y empresas. Puntualidad, experiencia y resultados visibles.</p>
+        <div class="d-flex gap-2">
+          <a href="#contacto" class="btn btn-success btn-lg">Solicitar presupuesto</a>
+          <a href="#servicios" class="btn btn-outline-secondary btn-lg">Ver servicios</a>
+        </div>
+        <ul class="mt-4 list-unstyled small text-muted">
+          <li>✔ Planes de mantenimiento personalizados</li>
+          <li>✔ Poda, riego, plantación y control de plagas</li>
+          <li>✔ Trabajos para hogares, condominios y empresas</li>
+        </ul>
+      </div>
+      <div class="col-lg-6 d-none d-lg-block">
+        <div class="card card-mock p-3">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Jardín" class="img-fluid rounded-3">
+          <div class="p-3">
+            <h5 class="mb-1">Mantenimiento de jardines</h5>
+            <p class="mb-0 small text-muted">Corte de césped, bordes, limpieza y control de malezas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="py-5">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col-md-8">
+        <h2 class="fw-bold">Nuestros servicios</h2>
+        <p class="text-muted">Ofrecemos soluciones completas para que tu espacio verde luzca sano, ordenado y hermoso todo el año.</p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Mantenimiento de jardines</h5>
+            <p class="card-text small text-muted">Corte de césped, desmalezado, limpieza de canteros y mantenimiento periódico para un jardín siempre prolijo.</p>
+            <div class="mt-3"><span class="price-badge">Desde $/mes</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Diseño y creación de jardines</h5>
+            <p class="card-text small text-muted">Paisajismo, selección de especies, distribución y ejecución de proyectos desde cero.</p>
+            <div class="mt-3"><span class="price-badge">Proyecto a medida</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Poda y control de árboles</h5>
+            <p class="card-text small text-muted">Poda de formación y mantenimiento, trabajos en altura y retirada de madera peligrosa.</p>
+            <div class="mt-3"><span class="price-badge">Por trabajo</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Sistemas de riego</h5>
+            <p class="card-text small text-muted">Instalación y mantenimiento de riego automático, optimización y reparaciones.</p>
+            <div class="mt-3"><span class="price-badge">Instalación</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Plantación y reemplazo</h5>
+            <p class="card-text small text-muted">Asesoramiento sobre especies, plantación profesional y cambio de plantas deterioradas.</p>
+            <div class="mt-3"><span class="price-badge">Por m²</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Control de plagas y fertilización</h5>
+            <p class="card-text small text-muted">Tratamientos seguros, mejora del suelo y planes de fertilización según temporada.</p>
+            <div class="mt-3"><span class="price-badge">Servicio puntual</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRECIOS / PACKS -->
+<section id="precios" class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h3 class="fw-bold">Planes y precios</h3>
+        <p class="text-muted">Planes pensados para distintos tamaños de jardín y necesidades. Precios orientativos; el presupuesto final se ajusta tras una visita o fotos.</p>
+        <ul class="list-unstyled">
+          <li class="mb-2">• <strong>Plan Básico</strong> — Corte de césped y limpieza mensual</li>
+          <li class="mb-2">• <strong>Plan Regular</strong> — Corte quincenal, desmalezado y revisión</li>
+          <li class="mb-2">• <strong>Plan Completo</strong> — Servicio semanal, fertilización y control de plagas</li>
+        </ul>
+        <a href="#contacto" class="btn btn-success">Pedir presupuesto</a>
+      </div>
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Cotiza rápido</h5>
+            <form id="quickQuote">
+              <div class="mb-2">
+                <input class="form-control" id="name" placeholder="Tu nombre" required>
+              </div>
+              <div class="mb-2">
+                <input class="form-control" id="address" placeholder="Dirección / Barrio" required>
+              </div>
+              <div class="mb-2 row">
+                <div class="col-6"><input class="form-control" id="area" placeholder="m² aproximados" required></div>
+                <div class="col-6"><input class="form-control" id="phone" placeholder="Teléfono" required></div>
+              </div>
+              <button class="btn btn-outline-success w-100" type="submit">Solicitar cotización</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="py-5">
+  <div class="container">
+    <h4 class="fw-bold mb-3">Clientes que confían</h4>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm">
+          <p class="mb-1 small">"Excelente trabajo. Mi jardín nunca estuvo tan prolijo. Puntuales y profesionales."</p>
+          <div class="text-muted small">— María P.</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm">
+          <p class="mb-1 small">"Recomendados para empresas: dejaron los canteros perfectos antes del evento."</p>
+          <div class="text-muted small">— Empresa XYZ</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm">
+          <p class="mb-1 small">"Instalaron el riego automático y me ahorro tiempo y agua."</p>
+          <div class="text-muted small">— Luis R.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-5 bg-white">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <h3 class="fw-bold">Contacto</h3>
+        <p class="text-muted">Solicitá presupuesto o consultá disponibilidad. Respondemos rápido.</p>
+        <p class="mb-1"><strong>Teléfono:</strong> <span id="phoneDisplay">+598 99 000 000</span></p>
+        <p class="mb-1"><strong>Email:</strong> <a href="mailto:info@jardineriapro.com">info@jardineriapro.com</a></p>
+        <p class="mb-1"><strong>Ubicación:</strong> Tu ciudad / barrio</p>
+
+        <div class="mt-3">
+          <!-- WhatsApp: reemplazar número (59899xxxxxx) por el correcto -->
+          <a id="waLink" href="https://wa.me/59899000000?text=Hola%20quiero%20un%20presupuesto%20para%20mi%20jard%C3%ADn" class="btn btn-success me-2" target="_blank">Contactar por WhatsApp</a>
+          <a href="#precios" class="btn btn-outline-secondary">Ver planes</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="card shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Envíanos los detalles</h5>
+            <form id="contactForm">
+              <div class="mb-2"><input class="form-control" id="cName" placeholder="Tu nombre" required></div>
+              <div class="mb-2"><input class="form-control" id="cPhone" placeholder="Teléfono o WhatsApp" required></div>
+              <div class="mb-2"><input class="form-control" id="cAddress" placeholder="Dirección / Barrio"></div>
+              <div class="mb-2"><textarea class="form-control" id="cMessage" rows="3" placeholder="Breve descripción del trabajo"></textarea></div>
+              <button class="btn btn-success w-100" id="sendBtn" type="submit">Enviar consulta</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div>
+      <strong>Jardinería Pro</strong><br>
+      <small class="text-muted">© 2025 Jardinería Pro</small>
+    </div>
+    <div class="small text-muted">Síguenos en redes • @jardineriapro</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Form handling: abre WhatsApp con mensaje prellenado para cotización rápida
+  document.getElementById('quickQuote').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = encodeURIComponent(document.getElementById('name').value || 'Sin nombre');
+    const addr = encodeURIComponent(document.getElementById('address').value || 'Sin dirección');
+    const area = encodeURIComponent(document.getElementById('area').value || 'No especificado');
+    const phone = encodeURIComponent(document.getElementById('phone').value || 'Sin teléfono');
+    const waNumber = '59899000000'; // REEMPLAZAR por número real sin +
+    const text = `Hola, soy ${name}. Quiero una cotización para un jardín de ${area} m2. Dirección: ${addr}. Tel: ${phone}`;
+    window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(text)}`, '_blank');
+  });
+
+  // Contact form -> muestra alerta y limpia (simulación)
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('cName').value || 'Cliente';
+    alert('Gracias ' + name + '. Tu consulta fue enviada — te contactaremos pronto.');
+    this.reset();
+  });
+</script>
+</body>
+</html>
